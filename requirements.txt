@@ -1,0 +1,7 @@
+pykeen>=1.10
+torch>=2.0
+pandas
+networkx
+matplotlib
+scikit-learn
+jupyter
